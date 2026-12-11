@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MohamedDz | Cyber Academy</title>
+<style>
+:root {
+  --bg:#030705;
+  --panel:#09120d;
+  --green:#00ff75;
+  --green2:#00c95c;
+  --text:#eafff0;
+  --muted:#91a99a;
+  --border:#123b25;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);color:var(--text);
+  font-family:Arial,sans-serif;line-height:1.8;
+  overflow-x:hidden;
+}
+body:before{
+  content:"";position:fixed;inset:0;z-index:-1;
+  background:
+  radial-gradient(ellipse at 15% 10%,#00391c55,transparent 40%),
+  radial-gradient(ellipse at 90% 70%,#004b2850,transparent 40%);
+}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+header{
+  position:sticky;top:0;z-index:20;
+  background:#030705ed;backdrop-filter:blur(15px);
+  border-bottom:1px solid var(--border);
+}
+.nav{
+  max-width:1200px;margin:auto;padding:14px 22px;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:15px;
+}
+.logo{font-size:22px;font-weight:900;color:var(--green)}
+.logo span{color:white}
+.links{display:flex;gap:20px;align-items:center}
+.links a{font-size:13px;color:var(--muted)}
+.links a:hover{color:var(--green)}
+.controls{display:flex;gap:9px}
+.control{
+  border:1px solid var(--border);background:#0b170f;
+  color:var(--green);padding:9px 13px;border-radius:10px;
+}
+.hero{
+  max-width:1200px;margin:auto;padding:105px 22px 80px;
+  display:grid;grid-template-columns:1.2fr .8fr;
+  align-items:center;gap:40px;
+}
+.tag{
+  display:inline-block;border:1px solid #08783a;
+  color:var(--green);padding:5px 13px;border-radius:30px;
+  font-size:12px;margin-bottom:20px;
+}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.2}
+h1 span{color:var(--green);text-shadow:0 0 28px #00ff7555}
+.hero p{color:var(--muted);margin:22px 0;max-width:650px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:12px 21px;border-radius:10px;
+  font-weight:bold;border:1px solid var(--green);
+}
+.primary{background:var(--green);color:#001b0b}
+.secondary{color:var(--green);background:#07130b}
+.terminal{
+  background:#020704;border:1px solid #08783a;
+  border-radius:16px;padding:20px;
+  box-shadow:0 0 35px #00ff7518;
+  font-family:monospace;direction:ltr;text-align:left;
+}
+.terminal-head{color:var(--green);border-bottom:1px solid #174329;padding-bottom:12px}
+.terminal pre{white-space:pre-wrap;color:#9bffbd;padding-top:18px;font-size:13px}
+.blink{animation:blink 1s infinite}
+@keyframes blink{50%{opacity:0}}
+section{max-width:1200px;margin:auto;padding:65px 22px}
+.section-head{text-align:center;margin-bottom:35px}
+.section-head h2{font-size:32px}
+.section-head h2 span{color:var(--green)}
+.section-head p{color:var(--muted);margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.card{
+  background:linear-gradient(145deg,#0b170f,#050b07);
+  border:1px solid var(--border);border-radius:15px;
+  padding:23px;transition:.25s;
+}
+.card:hover{transform:translateY(-5px);border-color:var(--green);box-shadow:0 8px 30px #00ff7510}
+.card .ico{font-size:28px;margin-bottom:12px}
+.card h3{color:var(--green);margin-bottom:8px}
+.card p{font-size:14px;color:var(--muted)}
+.card a{display:inline-block;margin-top:13px;color:var(--green);font-size:13px}
+.lesson{
+  margin-top:25px;padding:25px;background:#07120b;
+  border:1px solid var(--border);border-radius:15px;
+}
+.lesson code{display:block;background:#010402;padding:15px;
+  border-radius:8px;color:var(--green);direction:ltr;text-align:left;
+  overflow-x:auto;margin:12px 0}
+.platforms{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.platform{
+  text-align:center;background:var(--panel);
+  border:1px solid var(--border);padding:25px;border-radius:13px;
+}
+.platform strong{display:block;color:var(--green);font-size:19px}
+.price{font-size:35px;color:var(--green);font-weight:900}
+.old{text-decoration:line-through;color:#87958b;font-size:17px}
+.price-card{position:relative}
+.price-card .btn{margin-top:18px}
+footer{
+  border-top:1px solid var(--border);padding:35px 20px;
+  text-align:center;color:var(--muted);
+}
+footer strong{color:var(--green)}
+@media(max-width:850px){
+ .hero{grid-template-columns:1fr;padding-top:65px}
+ .grid{grid-template-columns:repeat(2,1fr)}
+ .links{display:none}
+ .platforms{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:520px){
+ .grid{grid-template-columns:1fr}
+ h1{font-size:40px}
+ section{padding:48px 17px}
+ .nav{padding:12px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <nav class="nav">
+  <div class="logo">Mohamed<span>Dz</span>_</div>
+  <div class="links">
+   <a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+   <a href="#courses" data-ar="الدورات" data-en="Courses">الدورات</a>
+   <a href="#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+   <a href="#lab" data-ar="المختبر" data-en="Lab">المختبر</a>
+   <a href="#prices" data-ar="الأسعار" data-en="Pricing">الأسعار</a>
+  </div>
+  <div class="controls">
+   <button class="control" onclick="toggleLanguage()" id="langBtn">EN | العربية</button>
+   <button class="control" onclick="toggleTheme()" title="Theme">◐</button>
+  </div>
+ </nav>
+</header>
+
+<main>
+<div class="hero" id="home">
+ <div>
+  <div class="tag" data-ar="من الصفر إلى الاحتراف في الأمن السيبراني" data-en="From beginner to cybersecurity skills">من الصفر إلى الاحتراف في الأمن السيبراني</div>
+  <h1>
+   <span data-ar="اكتشف عالم" data-en="Explore the world of">اكتشف عالم</span><br>
+   <span>CYBER SECURITY</span>
+  </h1>
+  <p data-ar="تعلم Linux وKali وPython والشبكات وأساسيات اختبار الاختراق الأخلاقي من خلال دروس منظمة وتطبيقات تعليمية داخل مختبرات مصرح بها."
+  data-en="Learn Linux, Kali, Python, networking and ethical penetration testing through structured lessons and authorized practice labs.">
+  تعلم Linux وKali وPython والشبكات وأساسيات اختبار الاختراق الأخلاقي من خلال دروس منظمة وتطبيقات تعليمية داخل مختبرات مصرح بها.</p>
+  <div class="actions">
+   <a href="#courses" class="btn primary" data-ar="ابدأ التعلم ←" data-en="Start Learning →">ابدأ التعلم ←</a>
+   <a href="#tools" class="btn secondary" data-ar="اكتشف الأدوات" data-en="Explore Tools">اكتشف الأدوات</a>
+  </div>
+ </div>
+ <div class="terminal">
+  <div class="terminal-head">● ● ● &nbsp; MohamedDz Terminal</div>
+  <pre>
+$ whoami
+MohamedDz Student
+
+$ academy --status
+[+] Linux lessons: READY
+[+] Cyber Lab: READY
+[+] Python: READY
+[+] Network Security: READY
+
+$ echo "LEARN • BUILD • PROTECT"
+LEARN • BUILD • PROTECT
+
+<span class="blink">▌</span>
+  </pre>
+ </div>
+</div>
+
+<section id="courses">
+ <div class="section-head">
+  <h2 data-ar="مسارات <span>التعلم</span>" data-en="Learning <span>Paths</span>">مسارات <span>التعلم</span></h2>
+  <p data-ar="ابدأ من الأساسيات وتقدم خطوة بخطوة" data-en="Start with fundamentals and progress step by step">ابدأ من الأساسيات وتقدم خطوة بخطوة</p>
+ </div>
+ <div class="grid">
+  <article class="card"><div class="ico">🐧</div><h3>Linux & Kali</h3><p data-ar="تعلم نظام Linux والطرفية والملفات والصلاحيات وأساسيات Kali Linux." data-en="Learn Linux, terminal, files, permissions and Kali Linux fundamentals.">تعلم نظام Linux والطرفية والملفات والصلاحيات وأساسيات Kali Linux.</p></article>
+  <article class="card"><div class="ico">🌐</div><h3>Networking</h3><p data-ar="افهم IP وDNS والمنافذ والبروتوكولات وكيفية حماية الشبكات." data-en="Understand IP, DNS, ports, protocols and network defense.">افهم IP وDNS والمنافذ والبروتوكولات وكيفية حماية الشبكات.</p></article>
+  <article class="card"><div class="ico">🐍</div><h3>Python</h3><p data-ar="تعلم البرمجة وبناء أدوات آمنة لتحليل البيانات والملفات." data-en="Learn programming and build safe tools for data and file analysis.">تعلم البرمجة وبناء أدوات آمنة لتحليل البيانات والملفات.</p></article>
+  <article class="card"><div class="ico">🛡️</div><h3>Cyber Defense</h3><p data-ar="تعلم اكتشاف المخاطر وتقوية الأنظمة ومراقبة السجلات." data-en="Learn threat detection, system hardening and log monitoring.">تعلم اكتشاف المخاطر وتقوية الأنظمة ومراقبة السجلات.</p></article>
+  <article class="card"><div class="ico">🔬</div><h3>Ethical Hacking</h3><p data-ar="مبادئ اختبار الاختراق في مختبرات تدريبية تملكها أو لديك تصريح لاختبارها." data-en="Penetration testing fundamentals in labs you own or are authorized to test.">مبادئ اختبار الاختراق في مختبرات تدريبية تملكها أو لديك تصريح لاختبارها.</p></article>
+  <article class="card"><div class="ico">📱</div><h3>Android & Termux</h3><p data-ar="تعلم أوامر Linux واستخدام Termux للتعلم والبرمجة على الهاتف." data-en="Learn Linux commands and use Termux for mobile learning and coding.">تعلم أوامر Linux واستخدام Termux للتعلم والبرمجة على الهاتف.</p></article>
+ </div>
+</section>
+
+<section id="tools">
+ <div class="section-head">
+  <h2 data-ar="مكتبة <span>الأدوات</span>" data-en="Security <span>Toolkit</span>">مكتبة <span>الأدوات</span></h2>
+  <p data-ar="تعرف على أدوات الأمن السيبراني واستخداماتها الدفاعية" data-en="Discover cybersecurity tools and their defensive uses">تعرف على أدوات الأمن السيبراني واستخداماتها الدفاعية</p>
+ </div>
+ <div class="grid">
+  <article class="card"><div class="ico">📡</div><h3>Nmap</h3><p data-ar="فهم اكتشاف الأجهزة والخدمات في شبكتك أو مختبرك." data-en="Understand host and service discovery on your own network or lab.">فهم اكتشاف الأجهزة والخدمات في شبكتك أو مختبرك.</p></article>
+  <article class="card"><div class="ico">🦈</div><h3>Wireshark</h3><p data-ar="تحليل حركة الشبكة وفهم البروتوكولات." data-en="Analyze network traffic and understand protocols.">تحليل حركة الشبكة وفهم البروتوكولات.</p></article>
+  <article class="card"><div class="ico">🧰</div><h3>Metasploit</h3><p data-ar="دراسة مفاهيم اختبار الاختراق في بيئات تدريبية معزولة." data-en="Study penetration-testing concepts in isolated training environments.">دراسة مفاهيم اختبار الاختراق في بيئات تدريبية معزولة.</p></article>
+  <article class="card"><div class="ico">🌍</div><h3>OWASP ZAP</h3><p data-ar="تعلم اختبار أمان تطبيقات الويب المصرح بها." data-en="Learn to test authorized web applications.">تعلم اختبار أمان تطبيقات الويب المصرح بها.</p></article>
+  <article class="card"><div class="ico">🔍</div><h3>Lynis</h3><p data-ar="تدقيق إعدادات Linux واكتشاف نقاط التحسين." data-en="Audit Linux configurations and identify improvements.">تدقيق إعدادات Linux واكتشاف نقاط التحسين.</p></article>
+  <article class="card"><div class="ico">🔐</div><h3>GPG</h3><p data-ar="التشفير والتوقيع الرقمي وحماية الملفات." data-en="Encryption, digital signatures and file protection.">التشفير والتوقيع الرقمي وحماية الملفات.</p></article>
+ </div>
+</section>
+
+<section id="lab">
+ <div class="section-head">
+  <h2 data-ar="مختبر <span>التعلم</span>" data-en="Learning <span>Lab</span>">مختبر <span>التعلم</span></h2>
+  <p data-ar="دروس تمهيدية آمنة للمبتدئين" data-en="Safe introductory lessons for beginners">دروس تمهيدية آمنة للمبتدئين</p>
+ </div>
+ <div class="lesson">
+  <h3 data-ar="الدرس 01 — أوامر Linux الأساسية" data-en="Lesson 01 — Basic Linux commands">الدرس 01 — أوامر Linux الأساسية</h3>
+  <p data-ar="هذه أوامر للتعرف على بيئة Linux وإدارة الملفات." data-en="These commands introduce Linux and basic file management.">هذه أوامر للتعرف على بيئة Linux وإدارة الملفات.</p>
+  <code>whoami<br>pwd<br>ls<br>mkdir practice<br>cd practice</code>
+  <p data-ar="جرب هذه الأوامر في بيئة Linux خاصة بك." data-en="Try these commands in your own Linux environment.">جرب هذه الأوامر في بيئة Linux خاصة بك.</p>
+ </div>
+ <div class="lesson">
+  <h3 data-ar="الدرس 02 — فهم الشبكات" data-en="Lesson 02 — Understanding networks">الدرس 02 — فهم الشبكات</h3>
+  <p data-ar="تعرف على معلومات اتصال جهازك وشبكتك المحلية." data-en="Inspect your device's connection and local network information.">تعرف على معلومات اتصال جهازك وشبكتك المحلية.</p>
+  <code>ip addr<br>ip route<br>ping 127.0.0.1</code>
+ </div>
+</section>
+
+<section id="remote">
+ <div class="section-head">
+  <h2 data-ar="تطوير <span>التطبيقات</span>" data-en="Application <span>Development</span>">تطوير <span>التطبيقات</span></h2>
+  <p data-ar="تعلم بناء تطبيقات مفيدة وآمنة" data-en="Learn to build useful and secure applications">تعلم بناء تطبيقات مفيدة وآمنة</p>
+ </div>
+ <div class="grid">
+  <article class="card"><div class="ico">📲</div><h3 data-ar="إدارة عن بُعد" data-en="Remote Administration">إدارة عن بُعد</h3><p data-ar="تطوير أدوات لإدارة أجهزتك بموافقة واضحة وتسجيل دخول وتشفير وإمكانية إيقاف الاتصال." data-en="Build tools to manage your own devices with clear consent, authentication, encryption and disconnect controls.">تطوير أدوات لإدارة أجهزتك بموافقة واضحة وتسجيل دخول وتشفير وإمكانية إيقاف الاتصال.</p></article>
+  <article class="card"><div class="ico">🔒</div><h3 data-ar="حماية التطبيقات" data-en="Application Security">حماية التطبيقات</h3><p data-ar="تعلم حماية البيانات وكلمات المرور والاتصالات." data-en="Learn to protect data, passwords and communications.">تعلم حماية البيانات وكلمات المرور والاتصالات.</p></article>
+  <article class="card"><div class="ico">⚙️</div><h3 data-ar="أدوات Python" data-en="Python Utilities">أدوات Python</h3><p data-ar="إنشاء أدوات فحص وتحليل دفاعية." data-en="Create defensive inspection and analysis utilities.">إنشاء أدوات فحص وتحليل دفاعية.</p></article>
+ </div>
+</section>
+
+<section id="platforms">
+ <div class="section-head">
+  <h2 data-ar="حماية <span>الحسابات</span>" data-en="Account <span>Security</span>">حماية <span>الحسابات</span></h2>
+  <p data-ar="تعلم حماية حساباتك والإبلاغ عن الانتهاكات الحقيقية" data-en="Protect your accounts and report genuine violations">تعلم حماية حساباتك والإبلاغ عن الانتهاكات الحقيقية</p>
+ </div>
+ <div class="platforms">
+  <div class="platform"><strong>Facebook</strong><span>Account Safety</span></div>
+  <div class="platform"><strong>TikTok</strong><span>Account Safety</span></div>
+  <div class="platform"><strong>Instagram</strong><span>Account Safety</span></div>
+  <div class="platform"><strong>X</strong><span>Account Safety</span></div>
+ </div>
+</section>
+
+<section id="prices">
+ <div class="section-head">
+  <h2 data-ar="برامج <span>التعلم</span>" data-en="Learning <span>Programs</span>">برامج <span>التعلم</span></h2>
+  <p data-ar="الأسعار المعروضة في تصميم الموقع" data-en="Prices displayed in this website design">الأسعار المعروضة في تصميم الموقع</p>
+ </div>
+ <div class="grid">
+  <article class="card price-card">
+   <h3 data-ar="Cyber Security Master" data-en="Cyber Security Master">Cyber Security Master</h3>
+   <p data-ar="مسار Linux والشبكات والأمن السيبراني والمختبرات التعليمية." data-en="Linux, networking, cybersecurity and educational labs.">مسار Linux والشبكات والأمن السيبراني والمختبرات التعليمية.</p>
+   <div class="old">$580</div><div class="price">$350</div>
+   <a class="btn primary" href="https://t.me/MohamedDzLa" data-ar="تواصل للاستفسار" data-en="Contact for details">تواصل للاستفسار</a>
+  </article>
+  <article class="card price-card">
+   <h3 data-ar="Secure Remote Development" data-en="Secure Remote Development">Secure Remote Development</h3>
+   <p data-ar="تعلم تطوير تطبيقات الإدارة عن بُعد الآمنة والمصرح بها." data-en="Learn to develop secure, authorized remote administration apps.">تعلم تطوير تطبيقات الإدارة عن بُعد الآمنة والمصرح بها.</p>
+   <div class="old">$300</div><div class="price">$250</div>
+   <a class="btn primary" href="https://t.me/MohamedDzLa" data-ar="تواصل للاستفسار" data-en="Contact for details">تواصل للاستفسار</a>
+  </article>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="section-head">
+  <h2 data-ar="تواصل مع <span>MohamedDz</span>" data-en="Contact <span>MohamedDz</span>">تواصل مع <span>MohamedDz</span></h2>
+  <p data-ar="تابع آخر الأخبار والدروس عبر Telegram" data-en="Follow updates and lessons on Telegram">تابع آخر الأخبار والدروس عبر Telegram</p>
+  <br><a class="btn primary" href="https://t.me/MohamedDzLa">✈ Telegram — @MohamedDzLa</a>
+ </div>
+</section>
+</main>
+
+<footer>
+ <strong>MohamedDz Cyber Academy</strong>
+ <p data-ar="تعلم • ابنِ • احمِ — التعليم الأمني مسؤولية" data-en="Learn • Build • Protect — Responsible security education">تعلم • ابنِ • احمِ — التعليم الأمني مسؤولية</p>
+</footer>
+
+<script>
+let currentLang="ar";
+function toggleLanguage(){
+ currentLang=currentLang==="ar"?"en":"ar";
+ document.documentElement.lang=currentLang;
+ document.documentElement.dir=currentLang==="ar"?"rtl":"ltr";
+ document.querySelectorAll("[data-ar][data-en]").forEach(el=>{
+   el.innerHTML=el.getAttribute("data-"+currentLang);
+ });
+ document.getElementById("langBtn").textContent=
+ currentLang==="ar"?"EN | العربية":"العربية | EN";
+}
+let light=false;
+function toggleTheme(){
+ light=!light;
+ if(light){
+  document.documentElement.style.setProperty("--bg","#eaf4ed");
+  document.documentElement.style.setProperty("--panel","#ffffff");
+  document.documentElement.style.setProperty("--text","#102218");
+  document.documentElement.style.setProperty("--muted","#52675a");
+ }else{
+  document.documentElement.style.setProperty("--bg","#030705");
+  document.documentElement.style.setProperty("--panel","#09120d");
+  document.documentElement.style.setProperty("--text","#eafff0");
+  document.documentElement.style.setProperty("--muted","#91a99a");
+ }
+}
+</script>
+</body>
+</html>
